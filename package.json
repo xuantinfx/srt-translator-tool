@@ -1,0 +1,21 @@
+{
+  "name": "srt-translator-google",
+  "version": "1.0.0",
+  "description": "A simple tool to translate SRT files using Google Translate API with batch processing and formatting preservation.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "srt",
+    "translate",
+    "subtitle",
+    "google-translate",
+    "batch"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.5.1"
+  }
+}
